@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-nr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu site</title>
+</head>
+<body>
+    <!--Titulos-->
+    <h1>Titulo mais importante</h1>
+    <h2></h2>
+    <h3></h3>
+    <h4></h4>
+    <h5></h5>
+    <h6></h6>
+
+    <p>Paragrafos</p>
+    <br> <!--Pula linha-->
+    <p><i>Italico</i></p>
+    <p><b>Negrito</b></p>
+    <p><strong>Palavra importante</strong></p> <!--Palavra importante, ajuda no SEO-->
+
+    <a>Links</a>
+    <a href="https://www.google.com/?hl=pt_BR">Site Google</a>
+    <br>
+    <a href="https://www.google.com/?hl=pt_BR" target="_blank">Site Google nova aba</a>
+    <br>
+    <a href="mailto:victor.chinelatto@gmail.com">Envie um email</a>
+
+    <!--Listas-->
+    <h2>5ª Série 1</h2>
+    <ol> <!--Lista Ordenada-->
+        <li>Ana</li>
+        <li>Bruna</li>
+        <li>Carlos</li>
+        <li>Daniel</li>
+    </ol>
+
+    <h2>Lista de Compras</h2>
+    <ul> <!--Lista NÃO Ordenada-->
+        <li>Alface</li>
+        <li>Beringela</li>
+        <li>Chuhu</li>
+    </ul>
+
+    <!--Elementos Estruturados-->
+    <div> <!--Caixa Divisória-->
+        <p>Lorem ipsum dolor sit <span>AMOR</span> amet consectetur adipisicing elit. Maxime debitis cumque beatae nostrum asperiores adipisci cum sunt iure odio ipsa pariatur, tempora nisi. Laboriosam odit pariatur rem. Fugiat, ullam rem.</p>
+    </div>
+    <span>Palavra SPAN</span> <br> <!--Serve para facilitar a estilização com CSS-->
+
+    <!--Imagens-->
+    <img src="https://bringatrailer.com/wp-content/uploads/2023/06/2021_nissan_gt-r_j1j07442-64694.jpg" alt="Foto Nissan GTR"
+    width="500";/>
+    <img src="./Nissan-GT-R-R35-1024x768.jpg" alt="Nissan-meu-GTR"
+    width="500"; border="3";/>
+    <figure>
+        <img src="./2021_nissan_gt-r_50-25467-scaled.webp" alt="Foto GTR"
+        width="500"; border="2"/>
+        <figcaption>Foto Nissan GTR</figcaption>
+    </figure>
+
+    <!--Tabelas-->
+    <table border="2" cellpadding="10" bordercolor="black">
+        <tr>
+            <th>Tipo</th>
+            <th>Valor</th>
+            <th>Data</th>
+        </tr>
+        <tr>
+            <td>Alimentação</td>
+            <td>R$ 30,00</td>
+            <td>27/05/2026</td>            
+        </tr>
+        <tr>
+            <td>Transporte</td>
+            <td>R$ 98,70</td>
+            <td>02/04/2025</td>            
+        </tr>
+    </table>
+
+    <!--Videos-->
+    <video 
+    controls
+    controlsList="nodownload"
+    autoplay
+    muted
+    poster="./2021_nissan_gt-r_50-25467-scaled.webp">
+    <source src="https://www.youtube.com/watch?v=tFUghSOIDrQ&list=RDtFUghSOIDrQ&start_radio=1">
+    </video> <br>
+
+    <!--iFrame-->
+    <iframe width="560" height="315" 
+    src="https://www.youtube.com/embed/tFUghSOIDrQ?si=qPAkOFKQxKN5U1og" 
+    title="YouTube video player" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    referrerpolicy="strict-origin-when-cross-origin" 
+    allowfullscreen></iframe> <br>
+
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29475.130154458977!2d-47.3804479!3d-22.5644649!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c88066db5f4dcd%3A0x3491ab8491d6ac66!2sParque%20Cidade%20de%20Limeira!5e0!3m2!1spt-BR!2sbr!4v1779911995024!5m2!1spt-BR!2sbr" 
+    width="600" height="450" 
+    style="border:1;" 
+    allowfullscreen="" 
+    loading="lazy" 
+    referrerpolicy="no-referrer-when-downgrade"></iframe> <br>
+
+    <!--input-->
+    <label> Rua:
+    <input
+        autocomplete="street-address"
+        placeholder="Digite seu endereço"
+    />
+    </label>
+
+    <!--Form (Formularios)-->
+    <form action="" method="get" enctype="multipart/form-data">
+        <h3>Digite seu endereço:</h3>
+        <label>
+            Rua:
+            <input type="text" name="rua" autocomplete="street-address"/>
+        </label>
+        <label>
+            Número:
+            <input type="number" name="numero"/>
+        </label>
+        <label>
+            Email
+            <input type="email" name="email"/>
+        </label>
+        <label>
+            Foto
+            <input type="file" name="arquivo"/>
+        </label>
+
+        <button type="submit">Envie seus dados!</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
